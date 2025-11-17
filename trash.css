@@ -1,0 +1,22 @@
+:root {
+    /* Light Mode Colors */
+    --bg-primary-light: #f9fafb;
+    --bg-secondary-light: #ffffff;
+    --text-primary-light: #111827;
+    --text-secondary-light: #6b7280;
+    --border-light: #e5e7eb;
+    --shadow-light: rgba(0, 0, 0, 0.1);
+    
+    /* Dark Mode Colors */
+    --bg-primary-dark: #111827;
+    --bg-secondary-dark: #1f2937;
+    --text-primary-dark: #f9fafb;
+    --text-secondary-dark: #9ca3af;
+    --border-dark: #374151;
+    --shadow-dark: rgba(0, 0, 0, 0.3);
+    
+    /* Gradient Colors */
+    --gradient-red: #ef4444;
+    --gradient-pink: #ec4899;
+    --gradient-purple: #a855f7;
+}
